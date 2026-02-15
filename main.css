@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+    padding: 0 4rem;
+    background-color: #141416;
+}
+.qw{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+}
+.we span{
+font-weight: 700;
+font-size: 16px;
+line-height: 16px;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: #B1B5C3;
+}
+.er h1{
+font-weight: 700;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: -2%;
+color: #FCFCFD;
+padding:  2rem 0;
+}
+.er p{
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #777E90;
+padding: 0 4rem;
+}
+.rt span{
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0%;
+background-color: #9757D7;
+color: #FCFCFD;
+border-radius: 3px;
+}
+.rt h1{
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FCFCFD;
+}
+.rt p{
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #777E90;
+}
+.ty{
+    padding: 4rem 0;
+}
+.ty span{
+    font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0%;
+background-color:#EF466F;
+color: #FCFCFD;
+border-radius: 3px;
+}
+.ty h1{
+    font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FCFCFD;
+}
+.ty p{
+    font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #777E90;
+}
+.yu{
+  padding: 2rem 0;
+}
+.yu span{
+        font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0%;
+background-color:#45B26B;
+color: #FCFCFD;
+border-radius: 3px;
+}
+.yu h1{
+       font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FCFCFD;
+
+}
+.yu p{
+        font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #777E90;
+}
+.op{
+    padding: 4rem 0;
+}
+.io{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 2rem 4rem;
+}
+
+    @media(max-width:1381px){
+      .qw{
+    display: grid;
+    grid-template-columns:1,1fr ;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+    padding: 50px;
+
+  }
+}
+@media(max-width:779px){
+    .ui{
+     padding: 0 4rem;
+    }
+     .io{
+    display: flex;
+    flex-wrap: wrap-reverse;
+    text-align: center;
+    align-items: center;
+    padding: 0px 60px ;
+    gap: 30px;
+    }
+}
